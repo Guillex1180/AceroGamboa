@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aceros Gamboa | Acero inoxidable, vidrio, aluminio y madera en Panamá</title>
+<meta name="description" content="Aceros Gamboa, Pueblo Nuevo, Ciudad de Panamá desde 2016. Fabricación a medida en acero inoxidable, galvanizado, hierro negro, vidrio, aluminio y madera. Cotización sin compromiso al +507 6853-5726.">
+<meta property="og:title" content="Aceros Gamboa — Transformamos materiales en soluciones extraordinarias">
+<meta property="og:description" content="Especialistas en acero inoxidable, galvanizado, hierro negro, vidrio, aluminio y madera en Ciudad de Panamá. Cotizamos sin compromiso.">
+<meta property="og:type" content="website">
+<link rel="icon" href="img/logo.jpg">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#inicio">
+    <img src="img/logo.jpg" alt="Logo Aceros Gamboa">
+    <span><strong>ACEROS GAMBOA</strong><small>Inv. Gamboa · Panamá</small></span>
+  </a>
+  <nav class="nav">
+    <a href="#materiales">Materiales</a>
+    <a href="#servicios">Servicios</a>
+    <a href="#proyectos">Proyectos</a>
+    <a href="#calculadora">Calculadora</a>
+    <a href="#asistente">Asistente</a>
+    <a href="#admin" class="nav-admin">Panel</a>
+  </nav>
+  <a class="btn btn-copper nav-cta" href="#cotizar">Solicitar cotización</a>
+</header>
+
+<main>
+  <section class="hero" id="inicio">
+    <div class="hero-bg" aria-hidden="true"></div>
+    <div class="hero-inner">
+      <p class="eyebrow">Pueblo Nuevo · Ciudad de Panamá · Desde 2016</p>
+      <h1>Transformamos materiales en <em>soluciones extraordinarias.</em></h1>
+      <p class="hero-sub">Especialistas en acero inoxidable, galvanizado, hierro negro, vidrio, aluminio y madera.
+        Desarrollamos soluciones a medida para proyectos residenciales, comerciales, arquitectónicos e industriales.
+        <strong>Le cotizamos sin compromiso.</strong></p>
+      <div class="hero-actions">
+        <a class="btn btn-copper" href="#cotizar">Solicitar cotización</a>
+        <a class="btn btn-ghost" href="#materiales">Explorar materiales</a>
+        <a class="btn btn-ghost" href="#proyectos">Ver proyectos</a>
+        <a class="btn btn-ghost" href="https://wa.me/50768535726" target="_blank" rel="noopener">Contactar a un especialista</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>2016</strong><span>Año de creación</span></div>
+        <div><strong>386</strong><span>Publicaciones en @acerosgamboa</span></div>
+        <div><strong>6</strong><span>Materiales especializados</span></div>
+        <div><strong>Sin compromiso</strong><span>Cotización a medida</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="materiales">
+    <p class="eyebrow">Catálogo</p>
+    <h2>Materiales</h2>
+    <p class="section-sub">Seis materiales, infinitas combinaciones. Toca un material para cotizarlo directamente.</p>
+    <div class="grid grid-materials" id="materials-grid"><p class="loading">Cargando catálogo…</p></div>
+  </section>
+
+  <section class="section section-alt" id="servicios">
+    <p class="eyebrow">Soluciones</p>
+    <h2>Servicios y fabricación a medida</h2>
+    <p class="section-sub">Del diseño a la instalación: cocinas industriales, barandales, fachadas, herrería arquitectónica y más.</p>
+    <div class="grid grid-services" id="services-grid"></div>
+  </section>
+
+  <section class="section" id="proyectos">
+    <p class="eyebrow">Portafolio</p>
+    <h2>Proyectos reales</h2>
+    <p class="section-sub">Trabajos publicados en nuestro Instagram
+      <a href="https://www.instagram.com/acerosgamboa/" target="_blank" rel="noopener">@acerosgamboa</a>.
+      Filtra por material o tipo de proyecto.</p>
+    <div class="filters" id="project-filters"></div>
+    <div class="grid grid-projects" id="projects-grid"></div>
+  </section>
+
+  <section class="section section-alt" id="calculadora">
+    <p class="eyebrow">Herramienta</p>
+    <h2>Calculadora de materiales</h2>
+    <p class="section-sub">Estima peso, superficie y volumen de láminas y tubos. Es una referencia de planificación:
+      <strong>no constituye una cotización</strong> ni incluye precios.</p>
+    <div class="calc card">
+      <label>Material
+        <select id="calc-material">
+          <option value="7.9">Acero inoxidable</option>
+          <option value="7.85">Acero galvanizado</option>
+          <option value="7.85">Hierro negro</option>
+          <option value="2.7">Aluminio</option>
+          <option value="2.5">Vidrio</option>
+          <option value="0.6">Madera (aprox.)</option>
+        </select>
+      </label>
+      <label>Pieza
+        <select id="calc-kind">
+          <option value="sheet">Lámina / plancha</option>
+          <option value="tube">Tubo redondo</option>
+        </select>
+      </label>
+      <div class="calc-fields" id="calc-sheet-fields">
+        <label>Largo (m)<input type="number" id="calc-length" value="2.44" min="0" step="0.01"></label>
+        <label>Ancho (m)<input type="number" id="calc-width" value="1.22" min="0" step="0.01"></label>
+        <label>Espesor (mm)<input type="number" id="calc-thickness" value="1.5" min="0" step="0.1"></label>
+      </div>
+      <div class="calc-fields hidden" id="calc-tube-fields">
+        <label>Diámetro exterior (mm)<input type="number" id="calc-diameter" value="38" min="0" step="0.1"></label>
+        <label>Espesor de pared (mm)<input type="number" id="calc-wall" value="1.5" min="0" step="0.1"></label>
+        <label>Largo (m)<input type="number" id="calc-tube-length" value="6" min="0" step="0.1"></label>
+      </div>
+      <label>Cantidad de piezas<input type="number" id="calc-qty" value="1" min="1" step="1"></label>
+      <div class="calc-result" id="calc-result" aria-live="polite"></div>
+      <button class="btn btn-ghost" id="calc-to-quote" type="button">Usar este cálculo en mi cotización</button>
+    </div>
+  </section>
+
+  <section class="section" id="cotizar">
+    <p class="eyebrow">Cotización inteligente</p>
+    <h2>Solicitar cotización</h2>
+    <p class="section-sub">Completa el formulario y recibe un <strong>folio único</strong>. Podrás enviar el resumen por
+      WhatsApp o correo. La cotización definitiva la revisa el equipo comercial; no se generan precios automáticos.</p>
+    <form class="card quote-form" id="quote-form">
+      <div class="form-grid">
+        <label>Nombre *<input name="name" required autocomplete="name"></label>
+        <label>Empresa<input name="company" autocomplete="organization"></label>
+        <label>Teléfono<input name="phone" type="tel" autocomplete="tel"></label>
+        <label>WhatsApp<input name="whatsapp" type="tel"></label>
+        <label>Correo electrónico<input name="email" type="email" autocomplete="email"></label>
+        <label>Tipo de cliente
+          <select name="clientType">
+            <option>Particular</option><option>Empresa</option><option>Arquitecto / Diseñador</option>
+            <option>Constructor</option><option>Restaurante / Comercio</option><option>Industrial</option>
+          </select>
+        </label>
+      </div>
+      <fieldset>
+        <legend>Materiales requeridos (puedes elegir varios)</legend>
+        <div class="check-row" id="quote-materials"></div>
+      </fieldset>
+      <div class="form-grid">
+        <label>Tipo de proyecto<input name="projectType" placeholder="Ej. cocina industrial, barandal, fachada"></label>
+        <label>Dimensiones<input name="dimensions" placeholder="Ej. 3.20 × 0.90 m"></label>
+        <label>Espesor<input name="thickness" placeholder="Ej. 1.5 mm"></label>
+        <label>Cantidad<input name="quantity" placeholder="Ej. 4 piezas"></label>
+        <label>Acabado<input name="finish" placeholder="Ej. pulido, satinado, mate"></label>
+        <label>Ubicación del proyecto<input name="location" placeholder="Ciudad / zona"></label>
+        <label>Fecha estimada de entrega<input name="deliveryDate" type="date"></label>
+        <label>Presupuesto aproximado (opcional)<input name="budget" placeholder="Ej. USD 1,000 – 2,000"></label>
+      </div>
+      <label>Descripción de requerimientos
+        <textarea name="description" rows="4" placeholder="Cuéntanos qué necesitas fabricar, medidas, diseño de referencia…"></textarea>
+      </label>
+      <label>Adjuntos (fotos, planos, PDF — se registra el nombre y se comparten por WhatsApp/correo)
+        <input type="file" id="quote-files" multiple accept="image/*,.pdf,.dwg,.dxf">
+      </label>
+      <p class="form-note" id="quote-files-note"></p>
+      <button class="btn btn-copper btn-lg" type="submit">Enviar solicitud y generar folio</button>
+      <div class="quote-result hidden" id="quote-result" aria-live="polite"></div>
+    </form>
+  </section>
+
+  <section class="section section-alt" id="asistente">
+    <p class="eyebrow">Orientación</p>
+    <h2>Asistente de materiales</h2>
+    <p class="section-sub">Pregunta por diferencias entre materiales o qué conviene para tu proyecto.
+      Responde solo con información del catálogo, sin inventar precios ni existencias.</p>
+    <div class="card assistant">
+      <div class="assistant-log" id="assistant-log">
+        <div class="msg msg-bot">Hola, soy el asistente de Aceros Gamboa. Pregúntame, por ejemplo:
+          «¿qué material conviene para un barandal de piscina?» o «diferencia entre inoxidable y galvanizado».</div>
+      </div>
+      <form class="assistant-form" id="assistant-form">
+        <input id="assistant-input" placeholder="Escribe tu pregunta…" autocomplete="off">
+        <button class="btn btn-copper" type="submit">Preguntar</button>
+      </form>
+    </div>
+  </section>
+
+  <section class="section" id="contacto">
+    <p class="eyebrow">Contacto</p>
+    <h2>Hablemos de tu proyecto</h2>
+    <div class="grid grid-contact">
+      <a class="card contact-card" href="https://wa.me/50768535726" target="_blank" rel="noopener">
+        <strong>WhatsApp / Teléfono</strong><span>+507 6853-5726</span></a>
+      <a class="card contact-card" href="mailto:Acerosgamboa@gmail.com">
+        <strong>Correo</strong><span>Acerosgamboa@gmail.com</span></a>
+      <a class="card contact-card" href="https://www.instagram.com/acerosgamboa/" target="_blank" rel="noopener">
+        <strong>Instagram</strong><span>@acerosgamboa</span></a>
+      <div class="card contact-card"><strong>Ubicación</strong><span>Pueblo Nuevo, Ciudad de Panamá, Panamá</span></div>
+    </div>
+  </section>
+
+  <section class="section section-admin" id="admin">
+    <p class="eyebrow">Propietario</p>
+    <h2>Panel administrativo</h2>
+    <div class="card" id="admin-login-box">
+      <form id="admin-login-form" class="admin-login">
+        <label>Contraseña del panel<input type="password" id="admin-password" autocomplete="current-password"></label>
+        <button class="btn btn-copper" type="submit">Entrar al panel</button>
+        <p class="form-note" id="admin-login-error"></p>
+      </form>
+    </div>
+    <div class="hidden" id="admin-panel">
+      <div class="admin-bar">
+        <div class="admin-stats" id="admin-stats"></div>
+        <div class="admin-actions">
+          <button class="btn btn-ghost" id="admin-export" type="button">Exportar CSV</button>
+          <button class="btn btn-ghost" id="admin-logout" type="button">Cerrar sesión</button>
+        </div>
+      </div>
+      <h3>Solicitudes de cotización</h3>
+      <div id="admin-quotes"><p class="loading">Cargando…</p></div>
+      <h3>Catálogo (materiales, servicios y proyectos)</h3>
+      <div class="admin-content-tools">
+        <button class="btn btn-copper" id="admin-new-content" type="button">+ Nuevo elemento</button>
+      </div>
+      <div id="admin-content"></div>
+      <form class="card hidden" id="admin-content-form">
+        <h4 id="admin-content-form-title">Editar elemento</h4>
+        <input type="hidden" name="id">
+        <div class="form-grid">
+          <label>Tipo
+            <select name="kind"><option value="material">Material</option>
+              <option value="service">Servicio</option><option value="project">Proyecto</option></select></label>
+          <label>Título<input name="title" required></label>
+          <label>Subtítulo<input name="subtitle"></label>
+          <label>Imagen (clave interna)<input name="image" placeholder="tina, fachada, escalera…"></label>
+        </div>
+        <label>Descripción<textarea name="description" rows="3"></textarea></label>
+        <div class="form-grid">
+          <label>Características (una por línea)<textarea name="items" rows="4"></textarea></label>
+          <label>Etiquetas (una por línea)<textarea name="tags" rows="4"></textarea></label>
+        </div>
+        <label>Subir fotografía (JPEG/PNG/WebP, máx. ~1.4 MB)<input type="file" id="admin-image-file" accept="image/jpeg,image/png,image/webp"></label>
+        <label class="check-inline"><input type="checkbox" name="active" checked> Activo (visible en la página)</label>
+        <div class="admin-actions">
+          <button class="btn btn-copper" type="submit">Guardar</button>
+          <button class="btn btn-ghost" type="button" id="admin-content-cancel">Cancelar</button>
+        </div>
+        <p class="form-note" id="admin-content-error"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <img src="img/logo.jpg" alt="Logo Aceros Gamboa">
+  <p><strong>Aceros Gamboa · Inv. Gamboa</strong><br>
+    Todo en acero inoxidable, galvanizado, hierro negro, vidrio, aluminio y madera.<br>
+    Pueblo Nuevo, Ciudad de Panamá · Desde 2016</p>
+  <p>
+    <a href="https://wa.me/50768535726" target="_blank" rel="noopener">WhatsApp +507 6853-5726</a> ·
+    <a href="mailto:Acerosgamboa@gmail.com">Acerosgamboa@gmail.com</a> ·
+    <a href="https://www.instagram.com/acerosgamboa/" target="_blank" rel="noopener">@acerosgamboa</a>
+  </p>
+  <p class="footer-note">Le cotizamos sin compromiso. Los precios definitivos los revisa y autoriza el equipo comercial.</p>
+</footer>
+
+<div class="sticky-cta">
+  <a class="btn btn-copper" href="#cotizar">Cotizar</a>
+  <a class="btn btn-whatsapp" href="https://wa.me/50768535726" target="_blank" rel="noopener">WhatsApp</a>
+</div>
+
+<dialog id="project-dialog" class="project-dialog">
+  <button class="dialog-close" id="dialog-close" aria-label="Cerrar">×</button>
+  <div id="dialog-body"></div>
+</dialog>
+
+<script src="app.js"></script>
+</body>
+</html>
